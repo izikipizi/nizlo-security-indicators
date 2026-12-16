@@ -27,6 +27,12 @@ Nizlo is legitimate remote monitoring and management software. Presence alone is
 
 The dataset intentionally omits unstable file hashes, unverified certificate attributes, shared-host indicators, customer or tenant identifiers, and unsupported abuse claims. The Nizlo.RemoteBridge.exe path can vary.
 
+## Windows installer provenance
+
+- For authorized deployment, use the package from your Nizlo workspace. Check the [official Downloads page](https://nizlo.com/downloads) and [Windows release manifest](https://app.nizlo.com/agent-releases/windows-x64/manifest.json) before a pilot. Wait for an approved release when the manifest reports a signing review.
+- If someone sends an unexpected installer, confirm the request through a known IT contact before opening it. [Report suspected abuse to Nizlo](https://nizlo.com/security#report-abuse) and say whether the package was run.
+- The [Community RMM Catalogue](https://github.com/0x706972686f/RMM-Catalogue/blob/main/rmm.csv) lists Nizlo and links to official Downloads. The catalogue helps identify software. The approval decision depends on the actual package and deployment authorization.
+
 ## Relationship disclosure
 
 Nizlo maintains this dataset and the canonical reference. This first-party relationship is explicit so defenders can assess provenance and scope.
