@@ -68,9 +68,12 @@
         <li><a href="https://github.com/mthcht/ThreatHunting-Keywords/blob/main/tools/L-N/Nizlo.csv">ThreatHunting-Keywords Nizlo entry</a> for documented endpoint and network identifiers.</li>
         <li><a href="https://github.com/Bert-JanP/Hunting-Queries-Detection-Rules/blob/main/Defender%20For%20Endpoint/Detect_Known_RAT_RMM_Process_Patterns.md">Hunting Queries Detection Rules process reference</a> for Microsoft Defender for Endpoint.</li>
       </ul>
+      <h3 id="lolrmm-catalogue-review">LOLRMM catalogue review</h3>
+      <p>The <a href="https://github.com/magicsword-io/LOLRMM/pull/343">maintainer’s draft</a> follows the <a href="https://github.com/magicsword-io/LOLRMM/pull/325">original Nizlo contribution</a>. As of December 16, the <a href="https://lolrmm.io/api/rmm_tools.json">published LOLRMM catalogue</a> did not include Nizlo. Inventory tools that import that catalogue may have different coverage if they maintain their own entries.</p>
+      <p>For review, the Windows executable names above are documented filenames. The dataset has no verified PE <code>OriginalFileName</code> metadata for these binaries. Use the published service and file identifiers with deployment and audit context when reviewing an authorized endpoint.</p>
     </section>
     <aside class="context"><strong>Relationship disclosure:</strong> Nizlo maintains this dataset. It intentionally excludes unstable hashes, unverified certificate attributes, shared-host indicators, and unsupported abuse claims. The canonical first-party source is the <a href="https://nizlo.com/guides/nizlo-rmm-security-indicators">Nizlo RMM security-indicator guide</a>.</aside>
   </main>
-  <footer class="wrap"><span>Maintained by Nizlo · Page updated November 25, 2026</span><span>Dataset version 1.1.0 · <a href="https://github.com/izikipizi/nizlo-security-indicators/blob/main/LICENSE">MIT License</a></span></footer>
+  <footer class="wrap"><span>Maintained by Nizlo · Page updated December 16, 2026</span><span>Dataset version 1.1.0 · <a href="https://github.com/izikipizi/nizlo-security-indicators/blob/main/LICENSE">MIT License</a></span></footer>
 </body>
 </html>
